@@ -17,13 +17,22 @@ export default function Hero() {
             </div>
             
             <div className="flex-1 flex justify-center items-center reveal-right mt-10 md:mt-0">
-                <div className="relative w-64 md:w-80 lg:w-96 aspect-[3/4] -rotate-3 hover:rotate-1 transition-transform duration-700">
+                <div className="relative w-64 md:w-80 lg:w-96 aspect-[3/4] -rotate-3 hover:rotate-1 transition-transform duration-700 drop-shadow-2xl">
                     {/* The actual photo */}
-                    <div className="absolute inset-0 p-[12%]">
-                        <img alt="Hero" className="w-full h-full object-cover shadow-2xl brightness-95 sepia-[0.1]" src={heroImg} />
+                    <div className="absolute inset-0 p-[12%] z-0 rounded-sm overflow-hidden">
+                        <img alt="Hero" className="w-full h-full object-cover brightness-95 sepia-[0.1]" src={heroImg} />
                     </div>
                     {/* The gold frame overlay */}
-                    <img alt="Frame" className="absolute inset-0 w-full h-full object-fill pointer-events-none blend-multiply scale-110 drop-shadow-2xl" src={frameImg} />
+                    <img 
+                        alt="Frame" 
+                        className="absolute inset-0 w-full h-full object-fill pointer-events-none z-10 scale-110" 
+                        style={{ 
+                            mixBlendMode: 'multiply', 
+                            WebkitMixBlendMode: 'multiply',
+                            transform: 'translateZ(0) scale(1.1)' 
+                        }} 
+                        src={frameImg} 
+                    />
                 </div>
             </div>
         </header>
