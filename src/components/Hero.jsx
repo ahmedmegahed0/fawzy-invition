@@ -12,7 +12,8 @@ export default function Hero() {
                 
                 <div className="h-[2px] w-32 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto md:mx-0 mb-8 opacity-70"></div>
                 
-                <p className="font-serif-elegant text-2xl md:text-4xl mb-4 text-[#2c3e50]">August 06, 2026</p>
+                <p className="font-serif-elegant text-2xl md:text-4xl mb-1 text-[#2c3e50]">August 06, 2026</p>
+                <p className="font-serif-elegant text-lg md:text-xl mb-4 text-[#2c3e50]/90">6/8/2026</p>
                 <p className="font-serif-elegant text-xl md:text-2xl italic text-[#2c3e50]/80">Silvy Hall • Thursday</p>
             </div>
             
